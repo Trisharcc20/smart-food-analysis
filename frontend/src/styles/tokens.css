@@ -1,0 +1,19 @@
+:root {
+  /* Change these variables to redesign the whole app without rewriting pages. */
+  --ink: #18263a;
+  --muted: #65748a;
+  --canvas: #f5f7fb;
+  --surface: #ffffff;
+  --surface-soft: #f0f5f6;
+  --sidebar: #101d30;
+  --sidebar-hover: #1a2e46;
+  --primary: #127a65;
+  --primary-dark: #0b5c4d;
+  --mint: #c9f4e6;
+  --border: #e4eaf0;
+  --shadow: 0 10px 36px rgba(20, 40, 65, .045);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 23px;
+  --font: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}

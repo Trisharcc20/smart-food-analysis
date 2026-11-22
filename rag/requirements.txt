@@ -1,0 +1,4 @@
+# Future optional environment; install after the core app works.
+langchain>=0.3
+chromadb>=0.6
+sentence-transformers>=3

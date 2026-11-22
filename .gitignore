@@ -1,0 +1,48 @@
+# Environment files / secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python / tests
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Frontend
+node_modules/
+frontend/dist/
+frontend/coverage/
+
+# Generated data and models
+data/raw/**
+!data/raw/**/.gitkeep
+!data/raw/.gitkeep
+data/interim/**
+!data/interim/.gitkeep
+data/processed/**
+!data/processed/.gitkeep
+ml/artifacts/**
+!ml/artifacts/.gitkeep
+ml/experiments/**
+!ml/experiments/.gitkeep
+rag/storage/**
+!rag/storage/.gitkeep
+!rag/storage/chroma/.gitkeep
+*.pkl
+*.joblib
+*.onnx
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.vscode/*.code-workspace
+*.log
